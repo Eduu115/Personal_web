@@ -1,0 +1,20 @@
+header{
+    position: fixed;
+    width: 100%;
+}
+body {
+    padding-top: 20%; /* Altura del header */
+    background-color: rgb(2, 3, 19);
+}
+
+#foto{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid white;
+}
+#foto img{
+    width: 100%;
+    height: auto;
+}
